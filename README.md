@@ -1,1 +1,1 @@
-# N-Body-Komputasi
+Dandi Rahmadi Putra (124290043)
